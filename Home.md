@@ -1,6 +1,7 @@
 Welcome to the util_codes wiki!
 
-## Plotly 간단 사용법
+Plotly 간단 사용법
+===============
 
     import plotly as pt
     import plotly.graph_objs as go
